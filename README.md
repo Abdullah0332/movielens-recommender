@@ -83,7 +83,7 @@ The dataset comes from `https://files.grouplens.org/datasets/movielens/ml-100k.z
 
 The tests never download anything. Where they need ratings they generate a small synthetic set (`tests/conftest.py`). That data only checks that the code behaves. Nothing in the Results section comes from it.
 
-`.github/workflows/tests.yml` runs the same command on push and pull request.
+`.github/workflows/tests.yml` runs the same command on push and pull request, on Python 3.13. It passed on 20 December 2026.
 
 ## Results
 
@@ -129,7 +129,6 @@ Tuned settings: popularity `min_rating=4`; item kNN `k=20, shrink=10, min_rating
 
 ## Not run yet
 
-- The GitHub Actions workflow. It is written but has never run, because nothing has been pushed. It needs a GitHub repository.
 - Other Python versions. `pyproject.toml` allows 3.11 and later. Only 3.13.9 was used.
 - Larger MovieLens datasets (1M, 20M). The download script and the dense matrices are specific to 100K. 1M needs a second loader for its file format. 20M needs sparse matrices, which this code does not have.
 - A paired significance test between item kNN and ALS, and repeated ALS runs with different seeds. All ALS numbers above come from seed 0.
