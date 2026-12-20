@@ -1,0 +1,721 @@
+{
+  "popularity": {
+    "params": {
+      "min_rating": 4
+    },
+    "validation": 0.08183867035162509,
+    "trials": [
+      {
+        "params": {
+          "min_rating": 1
+        },
+        "ndcg@10": 0.07870466100972044
+      },
+      {
+        "params": {
+          "min_rating": 4
+        },
+        "ndcg@10": 0.08183867035162509
+      }
+    ]
+  },
+  "item_knn": {
+    "params": {
+      "k": 200,
+      "shrink": 0.0,
+      "min_rating": 4
+    },
+    "validation": 0.1708335932800742,
+    "trials": [
+      {
+        "params": {
+          "k": 20,
+          "shrink": 0.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14856391383393905
+      },
+      {
+        "params": {
+          "k": 20,
+          "shrink": 0.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.16565013428146283
+      },
+      {
+        "params": {
+          "k": 20,
+          "shrink": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15032591444649002
+      },
+      {
+        "params": {
+          "k": 20,
+          "shrink": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.16166980957748775
+      },
+      {
+        "params": {
+          "k": 20,
+          "shrink": 50.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14198737123854813
+      },
+      {
+        "params": {
+          "k": 20,
+          "shrink": 50.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.15636426894113986
+      },
+      {
+        "params": {
+          "k": 50,
+          "shrink": 0.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15030409142445916
+      },
+      {
+        "params": {
+          "k": 50,
+          "shrink": 0.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.16513569911869833
+      },
+      {
+        "params": {
+          "k": 50,
+          "shrink": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15107954713670213
+      },
+      {
+        "params": {
+          "k": 50,
+          "shrink": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.1651468513372641
+      },
+      {
+        "params": {
+          "k": 50,
+          "shrink": 50.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14575573972028608
+      },
+      {
+        "params": {
+          "k": 50,
+          "shrink": 50.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.16392298812590939
+      },
+      {
+        "params": {
+          "k": 100,
+          "shrink": 0.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1551438133337895
+      },
+      {
+        "params": {
+          "k": 100,
+          "shrink": 0.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.16814102523818042
+      },
+      {
+        "params": {
+          "k": 100,
+          "shrink": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15627727159148003
+      },
+      {
+        "params": {
+          "k": 100,
+          "shrink": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.16780590616523075
+      },
+      {
+        "params": {
+          "k": 100,
+          "shrink": 50.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15315853518107625
+      },
+      {
+        "params": {
+          "k": 100,
+          "shrink": 50.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.16557484042618606
+      },
+      {
+        "params": {
+          "k": 200,
+          "shrink": 0.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15706739107739906
+      },
+      {
+        "params": {
+          "k": 200,
+          "shrink": 0.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.1708335932800742
+      },
+      {
+        "params": {
+          "k": 200,
+          "shrink": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15595576367127995
+      },
+      {
+        "params": {
+          "k": 200,
+          "shrink": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.1664529501582846
+      },
+      {
+        "params": {
+          "k": 200,
+          "shrink": 50.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.15590606699276036
+      },
+      {
+        "params": {
+          "k": 200,
+          "shrink": 50.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.15854082627388638
+      }
+    ]
+  },
+  "als": {
+    "params": {
+      "factors": 32,
+      "reg": 10.0,
+      "alpha": 1.0,
+      "min_rating": 4
+    },
+    "validation": 0.15898787257809258,
+    "trials": [
+      {
+        "params": {
+          "factors": 16,
+          "reg": 1.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14620173708081474
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 1.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.1480858464579415
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 1.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.10835089306322082
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 1.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.11788338288515325
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 1.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.07468878725839545
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 1.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.08316885723450634
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 10.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14927592553476068
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 10.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.15129283732089396
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 10.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.11383139742165069
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 10.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.12307765482320263
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 10.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.07717771884772463
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 10.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.08355518506895135
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 50.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14312892808647462
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 50.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.14516210297009183
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 50.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.12870413509394849
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 50.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.13692629132727874
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 50.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.08772784400227204
+      },
+      {
+        "params": {
+          "factors": 16,
+          "reg": 50.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.09709221499887764
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 1.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14143537807441794
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 1.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.15471472944890646
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 1.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.10678281244054683
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 1.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.12371044312673847
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 1.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.08864306078204517
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 1.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.09682376405852855
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 10.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1479520480582229
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 10.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.15898787257809258
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 10.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1108746265297725
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 10.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.12672832863389696
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 10.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.0849418591719186
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 10.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.10181834526963192
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 50.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.14399481830620384
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 50.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.14643405931198342
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 50.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.13236284631905892
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 50.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.1463971946128817
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 50.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.09390341966312529
+      },
+      {
+        "params": {
+          "factors": 32,
+          "reg": 50.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.1198965095092432
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 1.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1408612355669647
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 1.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.14494557594253205
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 1.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.11638496255685382
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 1.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.12562253742060775
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 1.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1080970546180651
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 1.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.10866021299394533
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 10.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.147787920599135
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 10.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.15672766213792835
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 10.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1210715328245055
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 10.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.13237864243332143
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 10.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1004900702312675
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 10.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.11515912189951469
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 50.0,
+          "alpha": 1.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1447515386265379
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 50.0,
+          "alpha": 1.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.14669177393844152
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 50.0,
+          "alpha": 10.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.13766317715798454
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 50.0,
+          "alpha": 10.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.15686344254521534
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 50.0,
+          "alpha": 40.0,
+          "min_rating": 1
+        },
+        "ndcg@10": 0.1131461841172625
+      },
+      {
+        "params": {
+          "factors": 64,
+          "reg": 50.0,
+          "alpha": 40.0,
+          "min_rating": 4
+        },
+        "ndcg@10": 0.12997621021567846
+      }
+    ]
+  }
+}

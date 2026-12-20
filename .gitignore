@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Raw MovieLens data is downloaded by scripts/download_data.py and is not redistributed.
+data/
+
+.env
+node_modules/
+.DS_Store

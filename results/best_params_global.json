@@ -1,0 +1,16 @@
+{
+  "popularity": {
+    "min_rating": 4
+  },
+  "item_knn": {
+    "k": 20,
+    "shrink": 10.0,
+    "min_rating": 4
+  },
+  "als": {
+    "factors": 16,
+    "reg": 10.0,
+    "alpha": 1.0,
+    "min_rating": 4
+  }
+}
